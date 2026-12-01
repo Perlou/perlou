@@ -1,9 +1,9 @@
 [
   {
     "name": "Python",
-    "size": 20747312,
+    "size": 20761314,
     "color": "#3572A5",
-    "percentage": "56.53"
+    "percentage": "56.54"
   },
   {
     "name": "Java",
@@ -15,7 +15,7 @@
     "name": "TypeScript",
     "size": 3471367,
     "color": "#3178c6",
-    "percentage": "9.46"
+    "percentage": "9.45"
   },
   {
     "name": "JavaScript",
@@ -27,13 +27,13 @@
     "name": "HTML",
     "size": 1481195,
     "color": "#e34c26",
-    "percentage": "4.04"
+    "percentage": "4.03"
   },
   {
     "name": "Go",
     "size": 1268575,
     "color": "#00ADD8",
-    "percentage": "3.46"
+    "percentage": "3.45"
   },
   {
     "name": "Vue",
@@ -57,7 +57,7 @@
     "name": "Shell",
     "size": 222084,
     "color": "#89e051",
-    "percentage": "0.61"
+    "percentage": "0.60"
   },
   {
     "name": "Jupyter Notebook",
@@ -81,7 +81,7 @@
     "name": "Makefile",
     "size": 20188,
     "color": "#427819",
-    "percentage": "0.06"
+    "percentage": "0.05"
   },
   {
     "name": "Nunjucks",
