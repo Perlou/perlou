@@ -7,7 +7,7 @@
       },
       "dependents": 0,
       "updated": "2026-12-02T04:31:29.382Z",
-      "searchScore": 11.943278,
+      "searchScore": 12.046729,
       "package": {
         "name": "@perlou/large-number",
         "keywords": [],
@@ -31,7 +31,7 @@
         }
       },
       "score": {
-        "final": 11.943278,
+        "final": 12.046729,
         "detail": {
           "popularity": 1,
           "quality": 1,
