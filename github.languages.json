@@ -1,27 +1,27 @@
 [
   {
     "name": "Python",
-    "size": 22575197,
+    "size": 22599436,
     "color": "#3572A5",
-    "percentage": "57.63"
+    "percentage": "57.64"
   },
   {
     "name": "Java",
     "size": 5040196,
     "color": "#b07219",
-    "percentage": "12.87"
+    "percentage": "12.85"
   },
   {
     "name": "TypeScript",
-    "size": 4091111,
+    "size": 4103336,
     "color": "#3178c6",
-    "percentage": "10.44"
+    "percentage": "10.47"
   },
   {
     "name": "JavaScript",
     "size": 2748667,
     "color": "#f1e05a",
-    "percentage": "7.02"
+    "percentage": "7.01"
   },
   {
     "name": "HTML",
@@ -79,9 +79,9 @@
   },
   {
     "name": "Makefile",
-    "size": 21506,
+    "size": 21789,
     "color": "#427819",
-    "percentage": "0.05"
+    "percentage": "0.06"
   },
   {
     "name": "Nunjucks",
