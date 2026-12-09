@@ -1,7 +1,7 @@
 [
   {
     "name": "Python",
-    "size": 22705986,
+    "size": 22713724,
     "color": "#3572A5",
     "percentage": "57.63"
   },
@@ -13,15 +13,15 @@
   },
   {
     "name": "TypeScript",
-    "size": 4185531,
+    "size": 4196570,
     "color": "#3178c6",
-    "percentage": "10.62"
+    "percentage": "10.65"
   },
   {
     "name": "JavaScript",
     "size": 2748667,
     "color": "#f1e05a",
-    "percentage": "6.98"
+    "percentage": "6.97"
   },
   {
     "name": "HTML",
