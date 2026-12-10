@@ -1,63 +1,63 @@
 [
   {
     "name": "Python",
-    "size": 23050676,
+    "size": 23291298,
     "color": "#3572A5",
-    "percentage": "57.98"
+    "percentage": "58.23"
   },
   {
     "name": "Java",
     "size": 5040196,
     "color": "#b07219",
-    "percentage": "12.68"
+    "percentage": "12.60"
   },
   {
     "name": "TypeScript",
     "size": 4196570,
     "color": "#3178c6",
-    "percentage": "10.56"
+    "percentage": "10.49"
   },
   {
     "name": "JavaScript",
     "size": 2748667,
     "color": "#f1e05a",
-    "percentage": "6.91"
+    "percentage": "6.87"
   },
   {
     "name": "HTML",
     "size": 1481638,
     "color": "#e34c26",
-    "percentage": "3.73"
+    "percentage": "3.70"
   },
   {
     "name": "Go",
     "size": 1268575,
     "color": "#00ADD8",
-    "percentage": "3.19"
+    "percentage": "3.17"
   },
   {
     "name": "Vue",
     "size": 651384,
     "color": "#41b883",
-    "percentage": "1.64"
+    "percentage": "1.63"
   },
   {
     "name": "CSS",
     "size": 496766,
     "color": "#663399",
-    "percentage": "1.25"
+    "percentage": "1.24"
   },
   {
     "name": "Rust",
     "size": 333359,
     "color": "#dea584",
-    "percentage": "0.84"
+    "percentage": "0.83"
   },
   {
     "name": "Shell",
     "size": 228641,
     "color": "#89e051",
-    "percentage": "0.58"
+    "percentage": "0.57"
   },
   {
     "name": "Jupyter Notebook",
@@ -79,7 +79,7 @@
   },
   {
     "name": "Makefile",
-    "size": 21979,
+    "size": 23847,
     "color": "#427819",
     "percentage": "0.06"
   },
