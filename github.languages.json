@@ -1,75 +1,81 @@
 [
   {
     "name": "Python",
-    "size": 23291298,
+    "size": 25536118,
     "color": "#3572A5",
-    "percentage": "58.23"
+    "percentage": "59.80"
   },
   {
     "name": "Java",
     "size": 5040196,
     "color": "#b07219",
-    "percentage": "12.60"
+    "percentage": "11.80"
   },
   {
     "name": "TypeScript",
-    "size": 4196570,
+    "size": 4589541,
     "color": "#3178c6",
-    "percentage": "10.49"
+    "percentage": "10.75"
   },
   {
     "name": "JavaScript",
     "size": 2748667,
     "color": "#f1e05a",
-    "percentage": "6.87"
+    "percentage": "6.44"
   },
   {
     "name": "HTML",
-    "size": 1481638,
+    "size": 1482073,
     "color": "#e34c26",
-    "percentage": "3.70"
+    "percentage": "3.47"
   },
   {
     "name": "Go",
     "size": 1268575,
     "color": "#00ADD8",
-    "percentage": "3.17"
+    "percentage": "2.97"
   },
   {
     "name": "Vue",
     "size": 651384,
     "color": "#41b883",
-    "percentage": "1.63"
+    "percentage": "1.53"
   },
   {
     "name": "CSS",
-    "size": 496766,
+    "size": 498736,
     "color": "#663399",
-    "percentage": "1.24"
+    "percentage": "1.17"
   },
   {
     "name": "Rust",
     "size": 333359,
     "color": "#dea584",
-    "percentage": "0.83"
+    "percentage": "0.78"
   },
   {
     "name": "Shell",
     "size": 228641,
     "color": "#89e051",
-    "percentage": "0.57"
+    "percentage": "0.54"
   },
   {
     "name": "Jupyter Notebook",
     "size": 92691,
     "color": "#DA5B0B",
-    "percentage": "0.23"
+    "percentage": "0.22"
+  },
+  {
+    "name": "PLpgSQL",
+    "size": 67954,
+    "color": "#336790",
+    "percentage": "0.16"
   },
   {
     "name": "SCSS",
     "size": 47411,
     "color": "#c6538c",
-    "percentage": "0.12"
+    "percentage": "0.11"
   },
   {
     "name": "Dockerfile",
@@ -79,7 +85,7 @@
   },
   {
     "name": "Makefile",
-    "size": 23847,
+    "size": 26665,
     "color": "#427819",
     "percentage": "0.06"
   },
@@ -87,19 +93,13 @@
     "name": "Nunjucks",
     "size": 18013,
     "color": "#3d8137",
-    "percentage": "0.05"
+    "percentage": "0.04"
   },
   {
     "name": "Less",
     "size": 16575,
     "color": "#1d365d",
     "percentage": "0.04"
-  },
-  {
-    "name": "PLpgSQL",
-    "size": 11513,
-    "color": "#336790",
-    "percentage": "0.03"
   },
   {
     "name": "CoffeeScript",
@@ -120,15 +120,15 @@
     "percentage": "0.01"
   },
   {
-    "name": "Go Template",
-    "size": 2780,
-    "color": "#00ADD8",
+    "name": "Mako",
+    "size": 3132,
+    "color": "#7e858d",
     "percentage": "0.01"
   },
   {
-    "name": "Mako",
-    "size": 2500,
-    "color": "#7e858d",
+    "name": "Go Template",
+    "size": 2780,
+    "color": "#00ADD8",
     "percentage": "0.01"
   },
   {
