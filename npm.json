@@ -2,12 +2,12 @@
   "packages": [
     {
       "downloads": {
-        "monthly": 17,
-        "weekly": 8
+        "monthly": 27,
+        "weekly": 11
       },
       "dependents": 0,
-      "updated": "2026-12-09T04:36:22.375Z",
-      "searchScore": 15.633308,
+      "updated": "2026-12-16T04:41:15.053Z",
+      "searchScore": 17.52588,
       "package": {
         "name": "@perlou/large-number",
         "keywords": [],
@@ -31,7 +31,7 @@
         }
       },
       "score": {
-        "final": 15.633308,
+        "final": 17.52588,
         "detail": {
           "popularity": 1,
           "quality": 1,
