@@ -1,5 +1,5 @@
 {
-  "totalContributions": 1058,
+  "totalContributions": 1048,
   "weeks": [
     {
       "contributionDays": [
@@ -2398,6 +2398,12 @@
         {
           "weekday": 0,
           "date": "2026-12-27",
+          "contributionCount": 0,
+          "color": "#ebedf0"
+        },
+        {
+          "weekday": 1,
+          "date": "2026-12-28",
           "contributionCount": 0,
           "color": "#ebedf0"
         }
